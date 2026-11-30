@@ -12,9 +12,9 @@ export default function Experience() {
         <details
           key={i}
           open={i === 0}
-          className={`group ${card} mb-3 px-6 transition-colors hover:bg-card2`}
+          className={`group ${card} mb-3 px-6 pb-6 transition-colors hover:bg-card2`}
         >
-          <summary className="relative flex cursor-pointer list-none flex-col gap-1 py-5 pr-12 [&::-webkit-details-marker]:hidden">
+          <summary className="relative flex cursor-pointer list-none flex-col gap-1 pt-5 pr-12 group-open:pb-5 [&::-webkit-details-marker]:hidden">
             <strong className="font-head text-xl leading-tight font-bold">
               {job.role} · {job.company}
             </strong>
@@ -28,7 +28,7 @@ export default function Experience() {
               +
             </span>
           </summary>
-          <ul className="mb-6 max-w-[75ch] list-disc space-y-2 pl-4.5 text-muted">
+          <ul className="max-w-[75ch] list-disc space-y-2 pl-4.5 text-muted">
             {job.highlights.map((h) => <li key={h}>{h}</li>)}
           </ul>
         </details>

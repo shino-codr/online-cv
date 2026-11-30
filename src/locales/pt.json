@@ -16,7 +16,7 @@
     "language": "Idioma",
     "goToTop": "Voltar ao topo"
   },
-  "hero": {
+  "header": {
     "title": "Engenheiro Frontend",
     "tagline": "React · GraphQL · Pagamentos e Subscrições",
     "summary": "Engenheiro Frontend com **mais de 9 anos** de experiência em **React, TypeScript, JavaScript e Node.js**. Atualmente na **OLX Group**, na equipa de Pagamentos e Subscrições, a desenvolver fluxos de faturação e pagamento para cerca de 20 000 concessionários automóveis em 3 mercados. Experiência em apostas de alto tráfego (Betfair), fintech (Lidya) e agência, com forte foco em **testes (BDD, TDD)** e **desenvolvimento assistido por IA** com Claude Code.",

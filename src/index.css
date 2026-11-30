@@ -23,7 +23,7 @@
   --color-dark: #08172a;
   --color-line: rgb(241 245 249 / 0.14);
   --font-head: "Bricolage Grotesque", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-sans: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 
 @layer base {

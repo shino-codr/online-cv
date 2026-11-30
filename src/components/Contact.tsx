@@ -17,7 +17,7 @@ export default function Contact({ cv }: { cv: ContactDetails }) {
             <a className={btnPrimary} href={`mailto:${cv.email}`}>{cv.email}</a>
             <a className={btn} href={cv.linkedin} target="_blank" rel="noreferrer">LinkedIn ↗</a>
             <a className={btn} href={cv.github} target="_blank" rel="noreferrer">GitHub ↗</a>
-            <a className={btn} href={asset(cv.pdf)} download>{t('hero.download')}</a>
+            <a className={btn} href={asset(cv.pdf)} download>{t('header.download')}</a>
           </div>
           {cv.phone && (
             <p className="mt-5 text-[15px] text-muted">

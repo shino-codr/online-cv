@@ -16,7 +16,7 @@
     "language": "Language",
     "goToTop": "Go to the top"
   },
-  "hero": {
+  "header": {
     "title": "Frontend Engineer",
     "tagline": "React · GraphQL · Payments & Subscriptions",
     "summary": "Frontend Engineer with **9+ years** of experience in **React, TypeScript, JavaScript and Node.js**. Currently at **OLX Group** in the Payments and Subscriptions team, building billing, invoicing and payment flows for ~20,000 car dealerships across 3 markets. Background in high-traffic betting (Betfair), fintech (Lidya) and agency work, with a strong focus on **testing (BDD, TDD)** and **AI-assisted development** with Claude Code.",

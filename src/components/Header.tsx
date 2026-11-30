@@ -4,7 +4,7 @@ import { Rich } from '../lib/Rich'
 import { asset } from '../lib/asset'
 import { btn, btnPrimary, wrap } from '../lib/ui'
 
-export default function Hero({ cv }: { cv: ContactDetails }) {
+export default function Header({ cv }: { cv: ContactDetails }) {
   const { t } = useTranslation()
   return (
     <div id="top" className={`${wrap} flex flex-col items-start gap-10 pt-10 pb-14 md:flex-row md:items-center md:gap-14 md:pt-16 md:pb-20`}>
@@ -27,15 +27,15 @@ export default function Hero({ cv }: { cv: ContactDetails }) {
         <h1 className="mb-4 font-head text-[clamp(38px,7.6vw,77px)] leading-[1.03] font-extrabold tracking-[-0.035em]">
           {cv.name}
           <br />
-          <span className="font-medium text-warm">{t('hero.title')}</span>
+          <span className="font-medium text-warm">{t('header.title')}</span>
         </h1>
-        <p className="mb-5 font-bold text-accent">{t('hero.tagline')}</p>
+        <p className="mb-5 font-bold text-accent">{t('header.tagline')}</p>
         <p className="mb-8 max-w-[58ch] text-lg text-muted [&_b]:font-semibold [&_b]:text-ink">
-          <Rich text={t('hero.summary')} />
+          <Rich text={t('header.summary')} />
         </p>
         <div className="flex flex-wrap gap-3">
-          <a className={btnPrimary} href={asset(cv.pdf)} download>{t('hero.download')}</a>
-          <a className={btn} href="#contact">{t('hero.contact')}</a>
+          <a className={btnPrimary} href={asset(cv.pdf)} download>{t('header.download')}</a>
+          <a className={btn} href="#contact">{t('header.contact')}</a>
           <a className={btn} href={cv.linkedin} target="_blank" rel="noreferrer">LinkedIn ↗</a>
           <a className={btn} href={cv.github} target="_blank" rel="noreferrer">GitHub ↗</a>
         </div>

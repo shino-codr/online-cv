@@ -1,6 +1,6 @@
 import { cv } from './data/cv'
 import Nav from './components/Nav'
-import Hero from './components/Hero'
+import Header from './components/Header'
 import Impact from './components/Impact'
 import Process from './components/Process'
 import Skills from './components/Skills'
@@ -15,7 +15,7 @@ export default function App() {
     <>
       <Nav name={cv.name} />
       <main>
-        <Hero cv={cv} />
+        <Header cv={cv} />
         <Impact />
         <Process />
         <Skills />
