@@ -1,0 +1,272 @@
+{
+  "meta": {
+    "title": "Tiago Esteves · Engenheiro Frontend",
+    "description": "Tiago Esteves, Engenheiro Frontend no Porto. React, TypeScript, GraphQL, pagamentos e subscrições."
+  },
+  "nav": {
+    "impact": "Impacto",
+    "process": "Como trabalho",
+    "skills": "Competências",
+    "experience": "Experiência",
+    "education": "Formação",
+    "beyond": "Fora do trabalho",
+    "contact": "Contacto",
+    "sections": "Secções",
+    "backToTop": "{{name}}, voltar ao topo",
+    "language": "Idioma",
+    "goToTop": "Voltar ao topo"
+  },
+  "hero": {
+    "title": "Engenheiro Frontend",
+    "tagline": "React · GraphQL · Pagamentos e Subscrições",
+    "summary": "Engenheiro Frontend com **mais de 9 anos** de experiência em **React, TypeScript, JavaScript e Node.js**. Atualmente na **OLX Group**, na equipa de Pagamentos e Subscrições, a desenvolver fluxos de faturação e pagamento para cerca de 20 000 concessionários automóveis em 3 mercados. Experiência em apostas de alto tráfego (Betfair), fintech (Lidya) e agência, com forte foco em **testes (BDD, TDD)** e **desenvolvimento assistido por IA** com Claude Code.",
+    "download": "Descarregar CV",
+    "contact": "Entrar em contacto"
+  },
+  "impact": {
+    "label": "Impacto",
+    "title": "Os números do trabalho até agora",
+    "items": [
+      {
+        "value": "~20k",
+        "label": "Concessionários servidos",
+        "sub": "Faturação e pagamentos em Portugal, Polónia e Roménia"
+      },
+      {
+        "value": "~300k",
+        "label": "Utilizadores em simultâneo",
+        "sub": "Site móvel da Betfair, com funcionalidades em tempo real via WebSockets"
+      },
+      {
+        "value": "9+",
+        "label": "Anos a desenvolver para a web",
+        "sub": "React, TypeScript, JavaScript e Node.js"
+      },
+      {
+        "value": "~60%",
+        "label": "Tempo de desenvolvimento poupado",
+        "sub": "Com Claude Code e skills personalizadas, e até 90% na escrita de testes"
+      }
+    ]
+  },
+  "process": {
+    "label": "Como trabalho",
+    "title": "Das regras de negócio a funcionalidades testadas",
+    "steps": [
+      {
+        "title": "Perceber o domínio",
+        "text": "Primeiro as regras de negócio, das subscrições e faturação às apostas ao vivo."
+      },
+      {
+        "title": "Especificar o comportamento",
+        "text": "Definir o que significa \"concluído\" com cenários BDD em Cucumber/Gherkin."
+      },
+      {
+        "title": "Construir em componentes",
+        "text": "Componentes React e TypeScript reutilizáveis, organizados com Atomic Design."
+      },
+      {
+        "title": "Testar o que importa",
+        "text": "Testes unitários em Jest, end-to-end e de screenshot para fluxos críticos."
+      },
+      {
+        "title": "Entregar mais rápido com IA",
+        "text": "Claude Code com skills personalizadas para acelerar o desenvolvimento e os testes."
+      }
+    ]
+  },
+  "skills": {
+    "label": "Competências",
+    "title": "Ferramentas que uso todos os dias",
+    "groups": [
+      {
+        "group": "Frontend",
+        "items": [
+          "React",
+          "TypeScript",
+          "JavaScript",
+          "Redux.js",
+          "RxJS",
+          "WebSockets",
+          "Tailwind CSS",
+          "CSS Modules",
+          "Storybook",
+          "Atomic Design"
+        ]
+      },
+      {
+        "group": "Backend e dados",
+        "items": [
+          "Node.js",
+          "GraphQL",
+          "Java",
+          "SQL",
+          "MySQL",
+          "SQL Server",
+          "MongoDB"
+        ]
+      },
+      {
+        "group": "Testes",
+        "items": [
+          "Jest",
+          "Cucumber",
+          "Gherkin",
+          "Protractor",
+          "Chai",
+          "BDD",
+          "TDD",
+          "Testes end-to-end",
+          "Testes de regressão visual"
+        ]
+      },
+      {
+        "group": "Modernização de legado",
+        "items": [
+          "AngularJS",
+          "jQuery",
+          "Gulp",
+          "Templates PHP → React"
+        ]
+      },
+      {
+        "group": "Outros",
+        "items": [
+          "Claude Code",
+          "Git",
+          "Princípios SOLID",
+          "Compatibilidade entre browsers",
+          "Pagamentos e subscrições"
+        ]
+      }
+    ]
+  },
+  "experience": {
+    "label": "Experiência",
+    "title": "Onde trabalhei",
+    "jobs": [
+      {
+        "role": "Engenheiro Frontend",
+        "company": "OLX Group",
+        "location": "Porto, Portugal",
+        "period": "nov. 2022 – presente",
+        "highlights": [
+          "Desenvolvo fluxos de subscrição, faturação e pagamento na equipa de Pagamentos e Subscrições, para cerca de 20 000 concessionários automóveis em Portugal, Polónia e Roménia.",
+          "Implemento lógica de negócio complexa de subscrições e faturação em React, TypeScript, Tailwind CSS e CSS Modules, consumindo APIs GraphQL.",
+          "Migrei 7 páginas de um frontend legado em PHP, jQuery e Gulp para React e TypeScript (2 de forma independente, 5 em pair programming).",
+          "Escrevo testes unitários em Jest, mais de 50 cenários BDD em Cucumber/Gherkin e testes de screenshot para fluxos críticos.",
+          "Uso Claude Code com skills personalizadas desde 2025, poupando cerca de 60% do tempo de desenvolvimento e até 90% na escrita de testes; fui onboarding buddy de um novo membro da equipa."
+        ]
+      },
+      {
+        "role": "Engenheiro Frontend",
+        "company": "Lidya",
+        "location": "Remoto",
+        "period": "out. 2021 – out. 2022",
+        "highlights": [
+          "Mantive um site de banca e crédito para pequenas empresas em África, numa pequena equipa de frontend, e desenvolvi o fluxo de pedido de empréstimo em vários passos em React e TypeScript.",
+          "Construí layouts responsivos e mobile-first, uma das grandes prioridades da equipa.",
+          "Refatorei uma base de código legada difícil de manter (~10 000 ficheiros, alguns com mais de 1000 linhas) em componentes React reutilizáveis."
+        ]
+      },
+      {
+        "role": "Engenheiro Frontend",
+        "company": "Blip.pt (cliente: Betfair)",
+        "location": "Porto, Portugal",
+        "period": "mai. 2018 – out. 2021",
+        "highlights": [
+          "Desenvolvi o site móvel da Betfair (~300 000 utilizadores em simultâneo), incluindo funcionalidades em tempo real via WebSockets com RxJS (mais tarde migrado para Redux.js) e suporte a browsers antigos.",
+          "Integrei o Betfair Rebuild numa squad selecionada para a segunda vaga (4 squads de 6), reconstruindo a app segundo os padrões modernos de React; o programa cresceu para mais de 10 squads.",
+          "Trabalhei numa camada GraphQL que agregava microsserviços de backend, com resolvers, selectors, adapters e reducers.",
+          "Migrei ~6 páginas de AngularJS para React e TypeScript e construí mais de 30 componentes do design system em Storybook, seguindo Atomic Design.",
+          "Escrevi testes end-to-end e de screenshot em Protractor com vista a 100% de cobertura funcional, assumindo um papel de Tech QA (~80% testes) para cumprir o prazo do Rebuild; formei 5 developers em Git."
+        ]
+      },
+      {
+        "role": "Engenheiro Frontend",
+        "company": "Hapibot Studio",
+        "location": "Porto, Portugal",
+        "period": "mar. 2017 – mai. 2018",
+        "highlights": [
+          "Entreguei mais de 5 projetos para clientes numa equipa full-stack de 4 developers: sites publicitários, um marketplace ao estilo Airbnb, uma plataforma de gestão de obras, um chatbot para Messenger e uma app de fitness ao estilo Tinder.",
+          "Desenvolvi frontends com React, AngularJS e jQuery, e backends com Node.js, MySQL, SQL Server e MongoDB.",
+          "Trabalhei diretamente com clientes e equipas para levantar requisitos e entregar funcionalidades."
+        ]
+      }
+    ]
+  },
+  "education": {
+    "label": "Formação",
+    "title": "Formação e certificações",
+    "educationHeading": "Formação",
+    "certificationsHeading": "Certificações",
+    "languagesHeading": "Idiomas",
+    "education": [
+      {
+        "year": "2017",
+        "title": "Licenciatura em Engenharia Informática",
+        "place": "ISEP – Instituto Superior de Engenharia do Porto",
+        "detail": "2014 – 2017"
+      }
+    ],
+    "certifications": [
+      {
+        "year": "2027",
+        "title": "Claude Code Engineer",
+        "place": "Anthropic",
+        "detail": "Em curso, conclusão prevista em fev. 2027",
+        "note": "Objetivo: construir uma aplicação RAG (retrieval-augmented generation)."
+      }
+    ],
+    "languages": "Português (nativo) · Inglês (proficiência profissional)"
+  },
+  "beyond": {
+    "label": "Fora do trabalho",
+    "title": "Quando não estou a programar",
+    "cards": [
+      {
+        "id": "trophies",
+        "title": "Caçador de platinas",
+        "text": "Persigo troféus de platina na PlayStation, um jogo de cada vez.",
+        "link": {
+          "label": "Ver o meu PSNProfiles",
+          "url": "https://psnprofiles.com/USshinotame"
+        }
+      },
+      {
+        "id": "cards",
+        "title": "Jogador de cartas",
+        "text": "Jogador competitivo de Digimon Card Game.",
+        "stats": [
+          {
+            "value": "Top 16",
+            "label": "Evento europeu, 2025"
+          },
+          {
+            "value": "Top 8",
+            "label": "Regional italiano, 2026"
+          }
+        ]
+      },
+      {
+        "id": "music",
+        "title": "Amante de música",
+        "text": "Ouço quase todos os géneros e tento ouvir um álbum novo por semana. Neste momento ando a explorar jazz fusion e a construir o meu perfil no Rate Your Music."
+      },
+      {
+        "id": "leetcode",
+        "title": "LeetCode, diariamente",
+        "text": "Comecei a fazer LeetCode para manter as competências afiadas, agora que a IA escreve cada vez mais código. Estou a fazer um curso de 150 problemas, mais o desafio diário.",
+        "link": {
+          "label": "Ver o meu perfil no LeetCode",
+          "url": "https://leetcode.com/u/7SUVe2OZRq/"
+        }
+      }
+    ]
+  },
+  "contact": {
+    "label": "Contacto",
+    "title": "Vamos falar sobre o seu próximo projeto de frontend.",
+    "call": "ou ligue para"
+  }
+}

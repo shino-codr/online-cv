@@ -1,0 +1,272 @@
+{
+  "meta": {
+    "title": "Tiago Esteves · Frontend Engineer",
+    "description": "Tiago Esteves, Frontend Engineer in Porto. React, TypeScript, GraphQL, payments and subscriptions."
+  },
+  "nav": {
+    "impact": "Impact",
+    "process": "How I work",
+    "skills": "Skills",
+    "experience": "Experience",
+    "education": "Education",
+    "beyond": "Beyond work",
+    "contact": "Contact",
+    "sections": "Sections",
+    "backToTop": "{{name}}, back to top",
+    "language": "Language",
+    "goToTop": "Go to the top"
+  },
+  "hero": {
+    "title": "Frontend Engineer",
+    "tagline": "React · GraphQL · Payments & Subscriptions",
+    "summary": "Frontend Engineer with **9+ years** of experience in **React, TypeScript, JavaScript and Node.js**. Currently at **OLX Group** in the Payments and Subscriptions team, building billing, invoicing and payment flows for ~20,000 car dealerships across 3 markets. Background in high-traffic betting (Betfair), fintech (Lidya) and agency work, with a strong focus on **testing (BDD, TDD)** and **AI-assisted development** with Claude Code.",
+    "download": "Download CV",
+    "contact": "Get in touch"
+  },
+  "impact": {
+    "label": "Impact",
+    "title": "Numbers from the work so far",
+    "items": [
+      {
+        "value": "~20k",
+        "label": "Car dealerships served",
+        "sub": "Billing, invoicing and payments across Portugal, Poland and Romania"
+      },
+      {
+        "value": "~300k",
+        "label": "Concurrent users",
+        "sub": "Betfair's mobile website, with real-time features over WebSockets"
+      },
+      {
+        "value": "9+",
+        "label": "Years building for the web",
+        "sub": "React, TypeScript, JavaScript and Node.js"
+      },
+      {
+        "value": "~60%",
+        "label": "Development time saved",
+        "sub": "Using Claude Code with custom skills, and up to 90% on test writing"
+      }
+    ]
+  },
+  "process": {
+    "label": "How I work",
+    "title": "From business rules to tested features",
+    "steps": [
+      {
+        "title": "Understand the domain",
+        "text": "Learn the business rules first, from subscriptions and billing to live betting."
+      },
+      {
+        "title": "Specify behaviour",
+        "text": "Agree on what \"done\" means with Cucumber/Gherkin BDD scenarios."
+      },
+      {
+        "title": "Build in components",
+        "text": "Reusable React and TypeScript components, organised with Atomic Design."
+      },
+      {
+        "title": "Test what matters",
+        "text": "Jest unit tests, end-to-end and screenshot tests for critical flows."
+      },
+      {
+        "title": "Ship faster with AI",
+        "text": "Claude Code with custom skills to speed up development and testing."
+      }
+    ]
+  },
+  "skills": {
+    "label": "Skills",
+    "title": "Tools I use every day",
+    "groups": [
+      {
+        "group": "Frontend",
+        "items": [
+          "React",
+          "TypeScript",
+          "JavaScript",
+          "Redux.js",
+          "RxJS",
+          "WebSockets",
+          "Tailwind CSS",
+          "CSS Modules",
+          "Storybook",
+          "Atomic Design"
+        ]
+      },
+      {
+        "group": "Backend and data",
+        "items": [
+          "Node.js",
+          "GraphQL",
+          "Java",
+          "SQL",
+          "MySQL",
+          "SQL Server",
+          "MongoDB"
+        ]
+      },
+      {
+        "group": "Testing",
+        "items": [
+          "Jest",
+          "Cucumber",
+          "Gherkin",
+          "Protractor",
+          "Chai",
+          "BDD",
+          "TDD",
+          "End-to-end testing",
+          "Visual regression testing"
+        ]
+      },
+      {
+        "group": "Legacy modernization",
+        "items": [
+          "AngularJS",
+          "jQuery",
+          "Gulp",
+          "PHP templates → React"
+        ]
+      },
+      {
+        "group": "Other",
+        "items": [
+          "Claude Code",
+          "Git",
+          "SOLID principles",
+          "Cross-browser compatibility",
+          "Payments & subscriptions"
+        ]
+      }
+    ]
+  },
+  "experience": {
+    "label": "Experience",
+    "title": "Where I've worked",
+    "jobs": [
+      {
+        "role": "Frontend Engineer",
+        "company": "OLX Group",
+        "location": "Porto, Portugal",
+        "period": "Nov 2022 – Present",
+        "highlights": [
+          "Build subscription, billing, invoicing and payment flows in the Payments and Subscriptions team, serving ~20,000 car dealerships across Portugal, Poland and Romania.",
+          "Implement complex subscription and billing business logic in React, TypeScript, Tailwind CSS and CSS Modules, consuming GraphQL APIs.",
+          "Migrated 7 pages from a legacy PHP, jQuery and Gulp frontend to React and TypeScript (2 independently, 5 in a pair).",
+          "Write Jest unit tests, 50+ Cucumber/Gherkin BDD scenarios and screenshot tests for critical flows.",
+          "Use Claude Code with custom skills since 2025, saving ~60% of development time and up to 90% on test writing; onboarding buddy for a new team member."
+        ]
+      },
+      {
+        "role": "Frontend Engineer",
+        "company": "Lidya",
+        "location": "Remote",
+        "period": "Oct 2021 – Oct 2022",
+        "highlights": [
+          "Maintained a banking and lending website for small businesses in Africa in a small frontend team, building the multi-step loan application flow in React and TypeScript.",
+          "Built responsive, mobile-first layouts, a major team focus.",
+          "Refactored a hard-to-maintain legacy codebase (~10,000 files, some over 1,000 lines) into reusable React components."
+        ]
+      },
+      {
+        "role": "Frontend Engineer",
+        "company": "Blip.pt (client: Betfair)",
+        "location": "Porto, Portugal",
+        "period": "May 2018 – Oct 2021",
+        "highlights": [
+          "Developed Betfair's mobile website (~300,000 concurrent users), including real-time features over WebSockets with RxJS (later migrated to Redux.js) and support for older browsers.",
+          "Joined the Betfair Rebuild with a squad selected for its second wave (4 squads of 6), rebuilding the app to modern React standards; the program grew to 10+ squads.",
+          "Worked on a GraphQL layer aggregating backend microservices, using resolvers, selectors, adapters and reducers.",
+          "Migrated ~6 AngularJS pages to React and TypeScript, and built 30+ design-system components in Storybook using Atomic Design.",
+          "Wrote Protractor end-to-end and screenshot tests toward 100% functional coverage, shifting into a Tech QA role (~80% testing) to meet the Rebuild deadline; trained 5 developers in Git."
+        ]
+      },
+      {
+        "role": "Frontend Engineer",
+        "company": "Hapibot Studio",
+        "location": "Porto, Portugal",
+        "period": "Mar 2017 – May 2018",
+        "highlights": [
+          "Delivered 5+ client projects in a 4-developer full-stack team: advertising websites, an Airbnb-style marketplace, a construction management platform, a Messenger chatbot and a Tinder-style fitness app.",
+          "Built frontends with React, AngularJS and jQuery, and backends with Node.js, MySQL, SQL Server and MongoDB.",
+          "Worked directly with clients and teams to gather requirements and deliver features."
+        ]
+      }
+    ]
+  },
+  "education": {
+    "label": "Education",
+    "title": "Education and certifications",
+    "educationHeading": "Education",
+    "certificationsHeading": "Certifications",
+    "languagesHeading": "Languages",
+    "education": [
+      {
+        "year": "2017",
+        "title": "Bachelor's Degree, Informatics Engineering",
+        "place": "ISEP – Instituto Superior de Engenharia do Porto",
+        "detail": "2014 – 2017"
+      }
+    ],
+    "certifications": [
+      {
+        "year": "2027",
+        "title": "Claude Code Engineer",
+        "place": "Anthropic",
+        "detail": "In progress, expected Feb 2027",
+        "note": "Goal: build a RAG (retrieval-augmented generation) application."
+      }
+    ],
+    "languages": "Portuguese (native) · English (professional working proficiency)"
+  },
+  "beyond": {
+    "label": "Beyond work",
+    "title": "When I'm not coding",
+    "cards": [
+      {
+        "id": "trophies",
+        "title": "Platinum hunter",
+        "text": "I chase platinum trophies on PlayStation, one game at a time.",
+        "link": {
+          "label": "See my PSNProfiles",
+          "url": "https://psnprofiles.com/USshinotame"
+        }
+      },
+      {
+        "id": "cards",
+        "title": "Card game player",
+        "text": "Competitive Digimon Card Game player.",
+        "stats": [
+          {
+            "value": "Top 16",
+            "label": "European event, 2025"
+          },
+          {
+            "value": "Top 8",
+            "label": "Italian regional, 2026"
+          }
+        ]
+      },
+      {
+        "id": "music",
+        "title": "Music lover",
+        "text": "I listen to almost every genre and aim for one new album a week. Currently dabbling in jazz fusion and building my Rate Your Music profile."
+      },
+      {
+        "id": "leetcode",
+        "title": "LeetCode, daily",
+        "text": "I started doing LeetCode to keep my skills sharp as AI writes more of the code. Working through a 150-problem course, plus the daily challenge.",
+        "link": {
+          "label": "See my LeetCode profile",
+          "url": "https://leetcode.com/u/7SUVe2OZRq/"
+        }
+      }
+    ]
+  },
+  "contact": {
+    "label": "Contact",
+    "title": "Let's talk about your next frontend project.",
+    "call": "or call"
+  }
+}
